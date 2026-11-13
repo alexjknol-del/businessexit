@@ -150,6 +150,7 @@ def page(path, title, meta, body, prio="0.6", stage=None):
 </ul></div>
 <div><h4>This site</h4><ul>
 <li><a href="/about/">About</a></li>
+<li><a href="/partners/">Partners</a></li>
 <li><a href="/contact/">Contact</a></li>
 <li><a href="/privacy/">Privacy</a></li>
 <li><a href="/cookies/">Cookies</a></li>

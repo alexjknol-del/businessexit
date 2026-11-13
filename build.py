@@ -237,12 +237,24 @@ def notfound(dist):
     open(os.path.join(dist, "404.html"), "w", encoding="utf-8").write(html)
 
 
+def partners():
+    body = """
+<h1>Partners</h1>
+<p class="stand">Business Exit links to a small number of independent external resources.</p>
+<h2>IBBA</h2>
+<p>IBBA is the International Business Brokers Association, the professional body for business brokers. <a href="https://www.ibba.org" target="_blank" rel="noopener">IBBA</a></p>
+<h2>European Commission SME portal</h2>
+<p>The European Commission SME portal covers rules, funding and business transfer across the single market. <a href="https://single-market-economy.ec.europa.eu/smes_en" target="_blank" rel="noopener">European Commission SME portal</a></p>
+"""
+    page("/partners/", 'Partners | Business Exit', 'External resources on business transfer and the European SME context that Business Exit links to.', body, "0.4")
+
+
 def main():
     dist = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dist")
     if os.path.isdir(dist):
         shutil.rmtree(dist)
     os.makedirs(dist)
-    home(); journey(); questions(); situations(); after(); statics()
+    home(); journey(); questions(); situations(); after(); statics(); partners()
     core.write(dist)
     notfound(dist)
     open(os.path.join(dist, "favicon.svg"), "w", encoding="utf-8").write(FAVICON)
