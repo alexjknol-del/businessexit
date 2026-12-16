@@ -5,7 +5,7 @@ import os, re, sys, html
 DIST = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dist")
 SITE = "https://businessexit.eu"
 MAIL = "info@businessexit.eu"
-ALLOWED = ("https://www.ibba.org", "https://single-market-economy.ec.europa.eu", "https://www.businessforsale.eu", SITE)
+ALLOWED = ("https://www.ibba.org", "https://single-market-economy.ec.europa.eu", "https://www.businessforsale.eu", SITE, "https://quotable.nl/", "https://www.google.com/maps?cid=6611566668106235213")
 
 ADDRESS = r"\b(you|your|yours|we|our|ours|us)\b"
 MONEY = r"(€|\$|£|EUR\s?\d|\d+\s?(euro|euros)\b)"

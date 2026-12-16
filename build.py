@@ -244,9 +244,43 @@ def partners():
 <h2>IBBA</h2>
 <p>IBBA is the International Business Brokers Association, the professional body for business brokers. <a href="https://www.ibba.org" target="_blank" rel="noopener">IBBA</a></p>
 <h2>European Commission SME portal</h2>
-<p>The European Commission SME portal covers rules, funding and business transfer across the single market. <a href="https://single-market-economy.ec.europa.eu/smes_en" target="_blank" rel="noopener">European Commission SME portal</a></p>
+<p>The European Commission SME portal covers rules, funding and business transfer across the single market. <a href="https://single-market-economy.ec.europa.eu/smes_en" target="_blank" rel="noopener">European Commission SME portal</a></p><h2>Articles</h2>
+<p>In Dutch: <a href="/articles/agrarische-bedrijven-en-tuinbouw-geo/">Agrarische bedrijven en tuinbouw: zo helpt GEO</a>.</p>
 """
     page("/partners/", 'Partners | Business Exit', 'External resources on business transfer and the European SME context that Business Exit links to.', body, "0.4")
+
+
+def articles():
+    body = """
+<p class="chapno">Article (Dutch)</p>
+<div lang="nl">
+<h1>Agrarische bedrijven en tuinbouw: zo helpt GEO</h1>
+<p class="stand">Hoe GEO agrarische bedrijven en tuinbouwbedrijven helpt om genoemd te worden in AI-antwoorden, met concrete stappen om te beginnen.</p>
+<p><a href="https://quotable.nl/">Quotable helpt ondernemers om zichtbaar te worden in AI-antwoorden</a>. Het GEO-bureau uit Someren scoort <a href="https://www.google.com/maps?cid=6611566668106235213">5 sterren in Google Reviews</a>, berekend over 4 beoordelingen op 1 december 2026. Voor telers, loonwerkers en leveranciers in de agrarische sector begint die zichtbaarheid bij duidelijke feiten.</p>
+<h2>Wie zoekt er eigenlijk?</h2>
+<p>Je doelgroep is vaak specifiek. Een teler zoekt een leverancier van een bepaald systeem. Een inkoper zoekt een kweker met een bepaald gewas. Een consument zoekt een boerderijwinkel in de buurt. Elke groep stelt andere vragen. Bepaal daarom eerst door wie je gevonden wilt worden.</p>
+<h2>Beschrijf aanbod en seizoen</h2>
+<p>Noem je gewassen, diensten of machines bij naam. Geef aan in welke maanden iets beschikbaar is. Vermeld hoeveelheden of capaciteit als je die wilt delen. Leg uit hoe iemand kan bestellen of reserveren. Werk de gegevens bij zodra het seizoen verandert. Verouderd aanbod leidt tot teleurgestelde bezoekers.</p>
+<h2>Maak vakkennis openbaar</h2>
+<ul>
+<li>Antwoorden op vragen over teelt of gebruik.</li>
+<li>Uitleg over keurmerken die je bedrijf heeft.</li>
+<li>Ervaringen met nieuwe technieken, inclusief tegenvallers.</li>
+<li>Informatie over levering en werkgebied.</li>
+</ul>
+<h2>Vertel wat jou onderscheidt</h2>
+<p>Veel agrarische websites bestaan uit een foto en een telefoonnummer. Dat is voor bestaande klanten soms genoeg. Nieuwe klanten en AI-diensten hebben meer nodig. Schrijf enkele alinea's over je bedrijf, werkwijze en ervaring. Gebruik eenvoudige woorden naast vaktermen. Zo begrijpen ook buitenstaanders wat je doet.</p>
+<h2>Benut bestaande netwerken</h2>
+<p>Coöperaties, studieclubs en vakbladen publiceren over leden en projecten. Streekplatforms schrijven over lokale producten. Controleer wat daar over jou staat. Bied actuele gegevens aan en corrigeer oude namen. Een open dag of proefproject kan een goede aanleiding zijn voor een bericht.</p>
+<h2>Test met gewone zinnen</h2>
+<p>Stel vragen zoals je klant ze zou stellen. Voeg waar logisch een streek of provincie toe. Herhaal de test per seizoen en daarnaast maandelijks. Noteer welke bedrijven verschijnen en welke websites als bron dienen. Die bronnen geven richting aan je volgende stap.</p>
+<h2>Houd eigenaarschap helder</h2>
+<p>Spreek af wie in het bedrijf de online gegevens bijhoudt. Dat kan de ondernemer zelf zijn of een familielid. Plan een vast moment na het oogstseizoen om alles na te lopen. Bewaar een lijst met sites waar je vermeld staat. Dan hoef je niet elk jaar opnieuw te zoeken en blijft het werk beperkt.</p>
+<h2>Praktisch starten</h2>
+<p>Heb je weinig kantoortijd, begin dan met één pagina per kwartaal. Zorg eerst dat je basisgegevens kloppen. Wil je een snel overzicht, vraag dan de gratis scan aan. Quotable stelt 5 tot 10 koopvragen aan ChatGPT en Google AI Overview. Binnen drie werkdagen zie je jouw score en die van concurrenten. Een vermelding kan niemand garanderen, maar je weet dan wel waar je begint.</p>
+</div>
+"""
+    page("/articles/agrarische-bedrijven-en-tuinbouw-geo/", 'Agrarische bedrijven en tuinbouw: zo helpt GEO | Business Exit', 'Hoe GEO agrarische bedrijven en tuinbouwbedrijven helpt om genoemd te worden in AI-antwoorden, met concrete stappen om te beginnen.', body, "0.5")
 
 
 def main():
@@ -254,7 +288,7 @@ def main():
     if os.path.isdir(dist):
         shutil.rmtree(dist)
     os.makedirs(dist)
-    home(); journey(); questions(); situations(); after(); statics(); partners()
+    home(); journey(); questions(); situations(); after(); statics(); partners(); articles()
     core.write(dist)
     notfound(dist)
     open(os.path.join(dist, "favicon.svg"), "w", encoding="utf-8").write(FAVICON)
